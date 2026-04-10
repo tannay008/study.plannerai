@@ -1,0 +1,13 @@
+{
+  "name": "study-planner-automation",
+  "version": "1.0.0",
+  "description": "Root entry point for study planner",
+  "scripts": {
+    "dev": "concurrently --kill-others \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "start": "node backend/index.js",
+    "build": "npm run build --prefix frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
